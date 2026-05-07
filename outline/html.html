@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 2rem;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            line-height: 1.5;
+        }
+        section{
+            margin-bottom: 2rem;
+        }
+        .box1{
+            width: 150px;
+            height: 100px;
+            background-color: aqua;
+            outline: 3px solid blue;
+        }
+
+        .box2{
+             width: 150px;
+            height: 100px;
+            background-color:blueviolet;
+            outline-width: 2px;
+            outline-color: black;
+            outline-style: dashed;
+            outline-offset: 5px;
+        }
+
+        button{
+            padding: 0.5rem 1rem;
+            font-size: 1rem;
+            background-color: brown;
+            color: aliceblue;
+            border: none;
+            border-radius: 4px;
+        }
+
+        button:focus{
+            outline: 3px solid red;
+            outline-offset: 0px;
+        }
+
+        input{
+            padding: 0.5rem 1rem;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input:focus{
+            outline: 3px solid red;
+            outline-offset: 0px;
+        }
+
+        h2{
+            margin-bottom: 0.5rem;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Css OutLine</h1>
+    <section>
+        <h2>Lorem, ipsum dolor.</h2>
+        <div class="box1"></div>
+    </section>
+    <section>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <div class="box2"></div>
+    </section>
+    <section>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <button>Click Here or Tab TO Focus</button>
+    </section>
+    <section>
+        <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+        <input type="text" placeholder="Focus Me With Tab">
+    </section>
+</body>
+</html>

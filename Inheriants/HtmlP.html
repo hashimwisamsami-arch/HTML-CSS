@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            color: aqua;
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: larger;
+            border: 1px solid darkblue;
+            font-weight: 400;
+            margin: 10px;
+        }
+
+        .overRide{
+            color: darkblue;
+        }
+
+    </style>
+</head>
+<body style="background-color:azure">
+    
+<div class="parent">
+<p>Lorem ipsum dolor sit <span style="color: red;">Hashim!</span> amet consectetur adipisicing elit. Quos, laboriosam.</p>
+<h3>Lorem ipsum dolor sit.</h3>
+<div class="parent">
+    <h2>Div2</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere, facilis?</p>
+    <div class="overRide">
+        <h2>Div3</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sit, facere!</p>
+    </div>
+</div>
+</div>
+
+</body>
+</html>

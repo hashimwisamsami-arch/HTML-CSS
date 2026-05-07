@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: beige;
+        }
+        p{
+            font-size: larger;
+            color: black;
+        }
+        .Light{
+            background-color: yellow;
+            color: white;
+        }
+        #Diddy{
+            color: red;
+            font-weight: 800;
+        }
+        [title]{
+            padding: 20px 0;
+            background-color: blue;
+        }
+        a:hover{
+            color: red;
+        }
+
+        div span{
+            background-color: red;
+        }
+
+        .cont > p{
+            background-color: aqua;
+            padding: 10px;
+        }
+
+        h2 + p{
+            color: darkred;  
+        }
+
+        h2 ~ p {
+      font-size: 14px;           /* Smaller font size for these paragraphs */
+    }
+
+     .btn.primary {
+      background-color: blue;    /* Blue background */
+      color: white;              /* White text */
+      padding: 10px;             /* Padding for the button */
+      border: none;              /* No border */
+      text-align: center;        /* Centered text */
+      display: inline-block;     /* Inline-block display for button-like appearance */
+    }
+
+    </style>
+</head>
+<body>
+    <p>Hashim Wisam Sami!!</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis, debitis! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Harum doloribus eaque earum reiciendis. Non dolor repellendus at fugit nesciunt, quam et odit optio beatae eos blanditiis soluta molestias tempore nostrum.</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis, debitis!</p>
+    <p class="Light">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+    <p id="Diddy">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Soluta, optio incidunt. Ut natus quibusdam dolor cum blanditiis temporibus sint similique eveniet. Inventore neque, alias dolores enim unde vero id nobis?</p>
+    <p title="information Bar">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates consequatur iusto placeat distinctio eius vero velit deleniti temporibus voluptatum sapiente minima iure nam, voluptatem corrupti possimus illum a earum aliquam?</p>
+    <a href="jjahh">Cklic Here.</a>
+    <div>
+        <p>Lorem ipsum <span>Cool</span> dolor sit amet.</p>
+    </div>
+    <div class="cont">
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deleniti voluptatibus facere quia quibusdam dolores necessitatibus dolore natus similique, aperiam eos impedit neque dignissimos dolor doloremque nam? Reiciendis in consequuntur harum?</p>
+        <div>
+            <p>kkkk</p>
+        </div>
+    </div>
+    <h2>Section Header</h2>
+  <p>This paragraph is immediately after an <code>&lt;h2&gt;</code> element, so it's styled with dark red text (adjacent sibling selector).</p>
+  <p>This paragraph is a sibling of the <code>&lt;h2&gt;</code> but not immediately adjacent, so it gets a smaller font size (general sibling selector).</p>
+  <div class="btn primary">Button Styled with Multiple Classes</div>
+
+</body>
+</html>

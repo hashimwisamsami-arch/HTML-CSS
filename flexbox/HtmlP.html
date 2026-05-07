@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+      color: #333;
+    }
+    .Cont-Gallary{
+        display: flex;
+        flex-wrap: wrap;
+        background-color: #999;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .GItem{
+        color: black;
+        flex: 1 1 calc(33% - 1rem);
+        margin: 0.5rem;
+        padding: 5rem;
+        background-color:bisque;
+        text-align: center;
+    }
+    .sit-footer{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    </style>
+</head>
+<body>
+    <section>
+        <div class="Cont-Gallary">
+            <div class="GItem">Item1</div>
+            <div class="GItem">Item2</div>
+            <div class="GItem">Item3</div>
+            <div class="GItem">Item4</div>
+            <div class="GItem">Item5</div>
+            <div class="GItem">Item6</div>
+
+        </div>
+    </section>
+    <footer class="sit-footer">
+        <div class="footer-col">
+      <h3>About Us</h3>
+      <p>We build responsive layouts using Flexbox.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>Email: info@example.com</p>
+      <p>Phone: +123 456 7890</p>
+    </div>
+    </footer>
+</body>
+</html>
